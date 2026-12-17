@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend Structure.md",
+                "file": "Admin Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Backend Structure"
+              "title": "Admin Dashboard"
             }
           }
         ]
@@ -187,11 +187,13 @@
   },
   "active": "b2ee4baeb01937ac",
   "lastOpenFiles": [
+    "Untitled.md",
     "Untitled.canvas",
-    "Authentication.md",
+    "Admin Dashboard.md",
     "API Reference.md",
-    "wikilinks.md",
     "Backend Structure.md",
+    "Authentication.md",
+    "wikilinks.md",
     "Visual Effects.md",
     "API Reference.md.tmp.31228.407111bee18e",
     "Testing Strategy.md",
@@ -200,7 +202,6 @@
     "Deployment Guide.md.tmp.31228.b4f93be61822",
     "Environment Config.md",
     "Frontend Structure.md",
-    "Admin Dashboard.md",
     "Order Management.md",
     "Checkout & Payment.md",
     "Shopping Cart.md",

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import DepthText from "./DepthText";
 
 export default function BrandStatement() {
   return (
@@ -36,11 +37,51 @@ export default function BrandStatement() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="text-4xl md:text-8xl lg:text-9xl font-black leading-none tracking-tight"
+          className="flex flex-col items-center justify-center gap-2 font-black leading-none"
         >
-          ELEVATE
-          <br />
-          YOUR STYLE
+          <DepthText
+            text="ELEVATE"
+            layers={34}
+            depth={2.4}
+            faceColor="#ffffff"
+            depthColor="#475569"
+            gradientDepth={false}
+            hoverPush={0.35}
+            float={false}
+            tilt={7.5}
+            pointerTracking
+            smoothing={0.14}
+            perspective={900}
+            autoOrbit
+            orbitSpeed={0.2}
+            fontSize="clamp(3rem, 11vw, 8rem)"
+            fontWeight={900}
+            shadow
+            outline={false}
+            intro
+          />
+
+          <DepthText
+            text="YOUR STYLE"
+            layers={34}
+            depth={2.4}
+            faceColor="#ffffff"
+            depthColor="#475569"
+            gradientDepth={false}
+            hoverPush={0.35}
+            float={false}
+            tilt={7.5}
+            pointerTracking
+            smoothing={0.14}
+            perspective={900}
+            autoOrbit
+            orbitSpeed={0.2}
+            fontSize="clamp(2.5rem, 9.5vw, 7rem)"
+            fontWeight={900}
+            shadow
+            outline={false}
+            intro
+          />
         </motion.h2>
 
         <motion.p
